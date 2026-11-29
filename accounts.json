@@ -1,0 +1,46 @@
+ [  
+  {
+    "account_name": "๛ᏦᎪᎷᎾᎠ⁸⁹⁵¹⁴⁰",
+    "account_region": "IND",
+    "uid": "8389585975",
+    "account_id": "18979937247",
+    "password": "64A0EFEF1415928FA411CD73065D72AEBC75CF1201EC1E02822F9B0BDDE9CBE2",
+    "proxy": "http://176.111.37.216:39811",
+    "jwt": "",
+    "status": "registered",
+    "created_at": "2026-11-01 14:14:22"
+  },
+  {
+    "account_name": "࿐ᴋᴀᴍᴏᴅ❖⁶⁰³⁴⁵",
+    "account_region": "IND",
+    "uid": "8389585987",
+    "account_id": "18979937250",
+    "password": "D8F8589FD8523BCD605DDA2FD0FA18512A7D311C9E7498A870E7FF68B3B7D048",
+    "proxy": "http://159.223.41.216:9090",
+    "jwt": "",
+    "status": "registered",
+    "created_at": "2026-11-01 14:14:22"
+  },
+  {
+    "account_name": "࿐ＫＡＭＯＤ☯²⁷²⁰⁸",
+    "account_region": "IND",
+    "uid": "8389586120",
+    "account_id": "18979937525",
+    "password": "9BE221270CE9BCC808F2EB7ECEEE7A0A43BCB55B35AD48C4C6DA6F7A4B745BCF",
+    "proxy": "http://144.124.251.24:10803",
+    "jwt": "",
+    "status": "registered",
+    "created_at": "2026-11-01 14:14:24"
+  },
+    {
+    "account_name": "☯ＫＡＭＯＤ²³²¹⁹¹",
+    "account_region": "IND",
+    "uid": "8389594787",
+    "account_id": "18979960741",
+    "password": "ABD4D1F2A55B5F6C4E8B4B1DAEFFB338FA1A0336C2E59983710CE4DFF2B1401F",
+    "proxy": "http://129.226.206.61:80",
+    "jwt": "",
+    "status": "registered",
+    "created_at": "2026-11-01 14:16:13"
+  }
+  ]
